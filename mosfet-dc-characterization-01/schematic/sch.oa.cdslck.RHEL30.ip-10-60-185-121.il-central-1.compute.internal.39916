@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      wolfnit
+HostName                       ip-10-60-185-121.il-central-1.compute.internal
+ProcessIdentifier              39916
+ProcessCreationTime_UTC        1792698778
+ProcessCreationTime_Readable   Thu Oct 22 19:52:58 2026 UTC
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /project/gpdk90/users/wolfnit/ws/nitai_lib/lab_1/schematic/sch.oa.cdslck
+TimeEditLocked                 Thu Oct 22 20:03:39 2026 UTC
